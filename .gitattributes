@@ -1,0 +1,8 @@
+# PDFs and images are binary: git must never change their line endings,
+# or a copy restored from GitHub could be a broken file.
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.webp binary

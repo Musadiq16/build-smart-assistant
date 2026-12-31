@@ -1,0 +1,12 @@
+homeowner_id,name,email,city,password_hash,must_change,created_at
+HO001,Ali Khan,ali.khan@demo.invalid,Peshawar,$2b$12$bYLYUs59SVRhNW1YxgDZguB1JJSalxK3AK1VkUZ717xyh1kaAwcpC,no,2026-11-01 09:00:00
+HO002,Usman Tariq,usman.tariq@demo.invalid,Abbottabad,$2b$12$ekBEs.di8S1yOXiVNoQIn.1tZ8kgWQMD0i2haL6.r8g6mYyRQsU7O,no,2026-11-01 09:00:00
+HO003,Ayesha Noor,ayesha.noor@demo.invalid,Islamabad,$2b$12$PHeiXqWeQZ0F1Z4gkkF77eh8SWMFgyk4Ef7cCifAYpcBvWfmNUmo2,no,2026-11-01 09:00:00
+HO004,Bilal Ahmad,bilal.ahmad@demo.invalid,Karachi,$2b$12$Z9A4F.dkCBiQAVs9m7UyfORKGtBzm4L/OUuXjl9igVCEQLdVtMPBq,no,2026-11-01 09:00:00
+HO005,Hamid Raza,hamid.raza@demo.invalid,Peshawar,$2b$12$KeB/b6Wfdk.KtiZs1hGBkeADbtM/rXmzJ5WFU8wdx81T8ndVScuJ2,no,2026-11-01 09:00:00
+HO006,Nadia Ali,nadia.ali@demo.invalid,Islamabad,$2b$12$GaXtqpdW6UIJFRXKcho2a.MgImOuevtuWQ76c8c91.fuZ0.85sqZy,no,2026-11-01 09:00:00
+HO007,Kamal Shah,kamal.shah@demo.invalid,Peshawar,$2b$12$zNHz9KU1OQtW5Otlt25RruF3iSkr2Oxd4jn4EzHrihaV68jGhOBi2,no,2026-11-01 09:00:00
+HO008,Zainab Iqbal,zainab.iqbal@demo.invalid,Abbottabad,$2b$12$IPI6Auc0q5t7uz7bqRFr8eM5S23ndUQq/hq.4Jdq.vvoUWdPsejRW,no,2026-11-01 09:00:00
+HO009,Farah Javed,farah.javed@demo.invalid,Lahore,$2b$12$6BU0ahCME6.Woyq93Iehq.Uh/S6COt0P7WjOtaxKHhCPmMkQRhTX6,no,2026-11-01 09:00:00
+HO010,Omar Siddiqui,omar.siddiqui@demo.invalid,Karachi,$2b$12$CCnti.tsosfz7BEMwA2U8.2F7vTrv6XcWZ8uM.ADZ8Pq0Ssjdg5KO,no,2026-11-01 09:00:00
+HO011,Danish Mirza,danish.mirza@demo.invalid,Islamabad,$2b$12$BO4HpAIyMknKrIpEFiVVSeNnl72NhfsvwVjWKbbzjMnfmBoP3942G,no,2026-11-01 09:00:00

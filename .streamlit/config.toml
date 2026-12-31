@@ -1,0 +1,81 @@
+# Look of the Streamlit screen (app.py). No secrets here: the key stays in .env.
+# Build Smart's colours and fonts (UI part 1). The fonts are the app's own copies in static/, so no
+# other website is asked for them. PDFs and emails keep their own look.
+[theme]
+base = "light"
+primaryColor = "#1A73E8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F5F5"
+textColor = "#242424"
+borderColor = "#D5DAE3"
+greenColor = "#16A34A"
+font = "Noto Sans, Noto Naskh Arabic, sans-serif"
+headingFont = "Noto Sans, Noto Naskh Arabic, sans-serif"
+headingFontWeights = 600
+baseFontSize = 16
+baseRadius = "8px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "2.5rem"
+# A smaller page title and smaller section headings (h1 to h6): the chat is the page, not the title.
+headingFontSizes = ["2rem", "1.5rem", "1.25rem", "1.125rem", "1rem", "0.875rem"]
+
+[[theme.fontFaces]]
+family = "Noto Sans"
+url = "app/static/noto-sans-latin-400-normal.woff2"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Noto Sans"
+url = "app/static/noto-sans-latin-500-normal.woff2"
+weight = 500
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Noto Sans"
+url = "app/static/noto-sans-latin-600-normal.woff2"
+weight = 600
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Noto Sans"
+url = "app/static/noto-sans-latin-700-normal.woff2"
+weight = 700
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Noto Naskh Arabic"
+url = "app/static/noto-naskh-arabic-arabic-400-normal.woff2"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Noto Naskh Arabic"
+url = "app/static/noto-naskh-arabic-arabic-600-normal.woff2"
+weight = 600
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#F6F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+borderColor = "#D5DAE3"
+paddingTop = "0.5rem"
+
+[client]
+toolbarMode = "minimal"
+# An error that nobody expected shows a general sentence. The lines of code stay in the terminal, not in the browser.
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# No address here: the online copy sets its own. On a laptop the start command names it, so only that computer can
+# open the app: uv run streamlit run app.py --server.address 127.0.0.1
+# An architect's portfolio PDF may have 30 MB (portfolio_check.py). No box can go above this number, so every other
+# upload box (agreement PDF, report photos) sets its own max_upload_size=10, the limit architect.py checks.
+maxUploadSize = 30
+# The fonts of the theme are served from static/. Everything in that folder is public.
+enableStaticServing = true

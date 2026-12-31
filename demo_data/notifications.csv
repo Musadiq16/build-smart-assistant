@@ -1,0 +1,2 @@
+notification_id,to_role,to_name,to_id,message,created_at,event,params,direction,from_id,seen_at,toasted_at
+N004,homeowner,Zainab Iqbal,HO008,Ar. Fahad sent you the report of your site visit on 2026-11-08.,2026-11-09 17:00,report_sent,"{""rid"": ""R002"", ""vid"": ""V005"", ""day"": ""2026-11-08"", ""h"": ""Zainab Iqbal"", ""a"": ""Ar. Fahad"", ""via"": ""screen""}",new,AR003,,

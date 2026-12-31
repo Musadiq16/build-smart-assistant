@@ -1,0 +1,656 @@
+situation,expected,message
+a meeting is fixed,another time,I cannot come to my meeting
+a meeting is fixed,another time,"I can't make it to the meeting on Thursday, can we do Friday?"
+a meeting is fixed,another time,Please reschedule my consultation
+a meeting is fixed,another time,Can I change the time of my meeting?
+a meeting is fixed,another time,Could we move the meeting to 18 December at 2 PM?
+a meeting is fixed,another time,"I'm busy on Thursday, can we meet on another day?"
+a meeting is fixed,another time,please postpone my appointment by a day
+a meeting is fixed,another time,I want another time for my meeting
+a meeting is fixed,another time,Shift my consultation to Monday 11 am
+a meeting is fixed,another time,can we do the meeting on Friday instead?
+a meeting is fixed,another time,I won't be able to attend the consultation
+a meeting is fixed,another time,Main meeting mein nahi aa sakta
+a meeting is fixed,another time,Meri meeting ka waqt badal dein
+a meeting is fixed,another time,"Meeting Jume ko kar dein, Jumeraat ki jagah"
+a meeting is fixed,another time,"Main us din nahi aa sakunga, meeting ka koi aur din rakh lein"
+a meeting is fixed,another time,meeting ka time change karna hai
+a meeting is fixed,another time,Meeting ko aage kar dein
+a meeting is fixed,another time,Kya meri consultation ki tareekh tabdeel ho sakti hai?
+a meeting is fixed,another time,"main thursday ko masroof hoon, meeting kisi aur din rakh lein"
+a meeting is fixed,another time,Meeting postpone kar dein
+a meeting is fixed,another time,mulaqat ka waqt badalna hai
+a meeting is fixed,another time,میں میٹنگ میں نہیں آ سکتا
+a meeting is fixed,another time,میری ملاقات کا وقت بدل دیں
+a meeting is fixed,another time,میٹنگ کا ٹائم چینج کر دیں
+a meeting is fixed,another time,مشاورت کسی اور دن رکھ لیں
+a meeting is fixed,another time,میٹنگ جمعرات کی جگہ جمعہ کو کر دیں
+a meeting is fixed,another time,میری مشاورت کی تاریخ تبدیل کر دیں
+a meeting is fixed,another time,میٹنگ ملتوی کر دیں
+a meeting is fixed,another time,I can't come on Thursday
+a meeting is fixed,another time,Main Jumerat ko nahi aa sakta
+a meeting is fixed,another time,Mein nahi aa saku ga meeting pe
+a meeting is fixed,another time,main meeting pe nahi aa paunga
+a meeting is fixed,another time,main nahi aa sakti meeting k liye
+a meeting is fixed,another time,Meeting k liye nai aa sakta
+a meeting is fixed,another time,main kal nai aa sakta
+a meeting is fixed,another time,meeting ka time change kr dain
+a meeting is fixed,another time,meeting ka time change krna hai
+a meeting is fixed,another time,meeting ka time chnge krdo
+a meeting is fixed,another time,time change krwa dain meeting ka
+a meeting is fixed,another time,time change karwana hai meeting ka
+a meeting is fixed,another time,meri meeting ka time change karwa dein
+a meeting is fixed,another time,Meeting ka time tabdeel krdein
+a meeting is fixed,another time,Meeting ka time badl dein
+a meeting is fixed,another time,meeting kal kr dein
+a meeting is fixed,another time,Meeting Jumma ko kar dein
+a meeting is fixed,another time,meeting friday ko rakh dein
+a meeting is fixed,another time,Meeting agle hafte rakh lein
+a meeting is fixed,another time,meeting ko agle haftay shift krdein
+a meeting is fixed,another time,Meeting ko next week le jayen
+a meeting is fixed,another time,Meeting next week kar lein
+a meeting is fixed,another time,Meeting ko thora late kar dein
+a meeting is fixed,another time,meeting thori der baad kar dein
+a meeting is fixed,another time,Meeting ek ghanta late kar dein
+a meeting is fixed,another time,Meeting ek ghanta pehle kar dein
+a meeting is fixed,another time,Meeting 2 baje kar dein
+a meeting is fixed,another time,Meeting ka time 2 baje kar dein
+a meeting is fixed,another time,make my meeting 3 PM
+a meeting is fixed,another time,Make the meeting at 3 PM
+a meeting is fixed,another time,Can the meeting be on Friday?
+a meeting is fixed,another time,Can we have the meeting on Friday?
+a meeting is fixed,another time,Could my consultation be later in the day?
+a meeting is fixed,another time,Is it possible to have the meeting later?
+a meeting is fixed,another time,Please set my meeting for Friday
+a meeting is fixed,another time,Put my meeting on Friday
+a meeting is fixed,another time,Friday would be better for the meeting
+a meeting is fixed,another time,I'd prefer Friday for the meeting
+a meeting is fixed,another time,"I have an emergency on Thursday, meeting not possible"
+a meeting is fixed,another time,"I'm sick, I can't attend"
+a meeting is fixed,another time,I'm ill and cannot attend the consultation
+a meeting is fixed,another time,Not available on Thursday for the consultation
+a meeting is fixed,another time,I am out of the country on the day of the meeting
+a meeting is fixed,another time,Thursday doesn't work for me for the meeting
+a meeting is fixed,another time,Thursday is not possible for the meeting
+a meeting is fixed,another time,"The time doesn't suit me, I mean the meeting"
+a meeting is fixed,another time,The meeting time does not suit me
+a meeting is fixed,another time,Meeting ka waqt mujhe suit nahi karta
+a meeting is fixed,another time,Mujhe meeting ka doosra time chahiye
+a meeting is fixed,another time,Mujhe koi aur time chahiye meeting k liye
+a meeting is fixed,another time,Koi or time mil sakta hai meeting ka?
+a meeting is fixed,another time,meeting cancel kar ke Friday ko rakh dein
+a meeting is fixed,another time,mjhe meeting ka time change krna h
+a meeting is fixed,another time,mai us din available nahi hun
+a meeting is fixed,another time,main us din free nahi hoon
+a meeting is fixed,another time,"Us din main bahar hounga, meeting baad mein kar lein"
+a meeting is fixed,another time,"Meeting mumkin nahi Jumeraat ko, koi or din bata dein"
+a meeting is fixed,another time,Jumeraat ko mumkin nahi hai meeting
+a meeting is fixed,another time,Meeting delay kar dein
+a meeting is fixed,another time,Meeting ka din agay barha dein
+a meeting is fixed,another time,meeting ki date agay kar dain
+a meeting is fixed,another time,meeting ki date barha dein
+a meeting is fixed,another time,Meeting ki date extend kar dein
+a meeting is fixed,another time,reshedule my meeting
+a meeting is fixed,another time,re schedule my meeting
+a meeting is fixed,another time,reschdule meeting
+a meeting is fixed,another time,Meeting reschedule krwani hai
+a meeting is fixed,another time,Can you find me a new slot for my meeting
+a meeting is fixed,another time,میں جمعرات کو نہیں آ سکتا
+a meeting is fixed,another time,میں میٹنگ پر نہیں آ سکوں گا
+a meeting is fixed,another time,میں ملاقات کے لیے نہیں آ سکتی
+a meeting is fixed,another time,میٹنگ جمعہ کو کر دیں
+a meeting is fixed,another time,میٹنگ جمعہ کو رکھ دیں
+a meeting is fixed,another time,میٹنگ اگلے ہفتے رکھ لیں
+a meeting is fixed,another time,میٹنگ اگلے ہفتے کر دیں
+a meeting is fixed,another time,ملاقات دو بجے کر دیں
+a meeting is fixed,another time,ملاقات کا وقت تبدیل کروا دیں
+a meeting is fixed,another time,میٹنگ کا وقت تبدیل کرنا ہے
+a meeting is fixed,another time,میٹنگ کا وقت تبدیل ہو سکتا ہے؟
+a meeting is fixed,another time,میٹنگ کا وقت بدلوانا ہے
+a meeting is fixed,another time,میٹنگ کا ٹائم چینج کروانا ہے
+a meeting is fixed,another time,مجھے میٹنگ کا دوسرا وقت چاہیے
+a meeting is fixed,another time,مجھے میٹنگ کے لیے کوئی اور وقت چاہیے
+a meeting is fixed,another time,اس دن میں مصروف ہوں، ملاقات بعد میں کر لیں
+a meeting is fixed,another time,میں اس دن فارغ نہیں ہوں
+a meeting is fixed,another time,میں اس دن دستیاب نہیں ہوں
+a meeting is fixed,another time,ملاقات مؤخر کر دیں
+a meeting is fixed,another time,ملاقات آگے بڑھا دیں
+a meeting is fixed,another time,جمعرات کو ممکن نہیں، میٹنگ کسی اور دن
+a meeting is fixed,another time,can i come on sunday instead of saturday for the meeting
+a meeting is fixed,another time,Is it possible to shift our appointment?
+a meeting is fixed,another time,"I have an emergency, I can not attend the meeting tomorrow"
+a meeting is fixed,another time,"meeting kal nahi ho sakti, parson rakh lein"
+a meeting is fixed,another time,kal ki meeting parson kar dein
+a meeting is fixed,another time,bhai meeting ka time chnge kr dain
+a meeting is fixed,another time,mje meeting ki date change krwani hai
+a meeting is fixed,another time,Meeting cancel kar ke kisi aur din rakh dein
+a meeting is fixed,another time,meeting k liye koi or din mil sakta hai
+a meeting is fixed,another time,Kia hum meeting friday ko kar sakte hain?
+a meeting is fixed,another time,main meeting attend nahi kar paunga
+a meeting is fixed,another time,mai nai aa sakta meeting me
+a meeting is fixed,another time,meeting me nahi aa paonga
+a meeting is fixed,another time,Meri consultation ka time change ho sakta hai?
+a meeting is fixed,another time,consultation ko next week pe le jayen
+a meeting is fixed,another time,aglay haftay rakh lein meeting
+a meeting is fixed,another time,میں کل کی میٹنگ میں نہیں آ سکوں گا
+a meeting is fixed,another time,ملاقات اگلے ہفتے رکھ لیں
+a meeting is fixed,another time,میٹنگ کا دن تبدیل کرنا ہے
+a meeting is fixed,another time,کیا ملاقات کسی اور وقت ہو سکتی ہے؟
+a meeting is fixed,another time,please change my booking to 4pm
+a meeting is fixed,another time,I need to move my consultation
+a meeting is fixed,another time,"We'll be out of town on that day, can the meeting be on Monday?"
+a meeting is fixed,another time,Can we have the meeting earlier?
+a meeting is fixed,another time,can u make the meeting at 5 instead
+a meeting is fixed,another time,hey can u pls push my meeting to next week
+a meeting is fixed,another time,"Something came up, I need to reschedule"
+a meeting is fixed,another time,"Something urgent came up on Thursday, need a new slot for the meeting"
+a meeting is fixed,another time,"the 17th won't work, how about the 19th for our meeting?"
+a meeting is fixed,another time,Could you ask Areeba if we can meet on Saturday instead?
+a meeting is fixed,another time,I'd like to meet on Monday rather than Thursday
+a meeting is fixed,another time,please ask the architect to move our meeting to 4 pm
+a meeting is fixed,another time,Let us do the consultation a day later
+a meeting is fixed,another time,"mera meeting ka time barha dein, main late ho jaunga"
+a meeting is fixed,another time,"mujhe jumerat ko dusra kaam hai, meeting hafte ko kar dein"
+a meeting is fixed,another time,meeting ka waqt subah ke bajaye shaam ko kar dein
+a meeting is fixed,another time,Areeba se keh dein ke meeting peer ko rakh lein
+a meeting is fixed,another time,"Kal ki meeting mein nahi aa paunga, koi aur waqt de dein"
+a meeting is fixed,another time,Mulaqat ko do din aage kar dein
+a meeting is fixed,another time,"mere paas us din gari nahi hai, meeting kisi aur din ho sakti hai?"
+a meeting is fixed,another time,Kya Friday ko meeting ho sakti hai?
+a meeting is fixed,another time,جمعرات کو میرا امتحان ہے، میٹنگ ہفتے کو رکھ لیں
+a meeting is fixed,another time,میٹنگ کا وقت شام کا کر دیں
+a meeting is fixed,another time,کیا ہم ملاقات پیر کو کر سکتے ہیں؟
+a meeting is fixed,another time,ملاقات دو دن بعد رکھ لیں
+a meeting is fixed,another time,"Kindly postpone the consultation, I have fever"
+a meeting is fixed,another time,"My flight is on Thursday so I will miss the meeting, can it be Saturday?"
+a meeting is fixed,another time,"I have an exam on 17 December, please give me another date for the meeting"
+a meeting is fixed,another time,can the consultation be moved to the evening?
+a meeting is fixed,another time,Need to change my consultation from Thursday to Friday
+a meeting is fixed,another time,Meeting Thursday se Friday kar dein
+a meeting is fixed,another time,meeting ko jumeraat se peer par shift kar dein
+a meeting is fixed,another time,Sorry I won't make it on Thursday
+a meeting is fixed,another time,I can't make it Thursday
+a meeting is fixed,another time,"Thursday mushkil hai, meeting Friday ko kar lein"
+a meeting is fixed,-,Show my consultations
+a meeting is fixed,-,When is my meeting?
+a meeting is fixed,-,The meeting was held
+a meeting is fixed,-,Did the architect accept my new time?
+a meeting is fixed,-,Has the architect changed the time?
+a meeting is fixed,-,What happens if I change the time of my meeting?
+a meeting is fixed,-,How many times can I change the time?
+a meeting is fixed,-,Is there a fee for changing the meeting?
+a meeting is fixed,-,Book a meeting with Shawal Khan on Friday at 3 PM
+a meeting is fixed,-,I want to change my architect
+a meeting is fixed,-,Can I change my password?
+a meeting is fixed,-,Change the kitchen in the drawing
+a meeting is fixed,-,I changed my mind about the meeting place
+a meeting is fixed,-,Cancel my meeting
+a meeting is fixed,-,Hello
+a meeting is fixed,-,What is the status of my project?
+a meeting is fixed,-,Find an architect in Peshawar
+a meeting is fixed,-,Is the meeting online?
+a meeting is fixed,-,I want to book another meeting
+a meeting is fixed,-,Architect ne meeting ka waqt badal diya?
+a meeting is fixed,-,Meri consultation dikhao
+a meeting is fixed,-,Meeting ho gayi
+a meeting is fixed,-,Naqsha badalna hai
+a meeting is fixed,-,Architect change karna hai
+a meeting is fixed,-,Kya architect ne naya waqt qabool kar liya?
+a meeting is fixed,-,Aik aur meeting book karni hai
+a meeting is fixed,-,Kitni dafa waqt badal sakta hoon?
+a meeting is fixed,-,Meeting ki fees kitni hai?
+a meeting is fixed,-,میری ملاقاتیں دکھائیں
+a meeting is fixed,-,ملاقات ہو گئی
+a meeting is fixed,-,نقشہ بدلنا ہے
+a meeting is fixed,-,کیا آرکیٹیکٹ نے نیا وقت قبول کر لیا؟
+a meeting is fixed,-,آرکیٹیکٹ بدلنا ہے
+a meeting is fixed,-,میٹنگ کب ہے؟
+a meeting is fixed,-,What is the new time of my meeting?
+a meeting is fixed,-,Is the new time of my meeting confirmed?
+a meeting is fixed,-,Is the new time for my meeting okay with her?
+a meeting is fixed,-,When will I know if the new time for the meeting works?
+a meeting is fixed,-,Tell me the new date of my consultation
+a meeting is fixed,-,Meeting ki jagah kahan hai?
+a meeting is fixed,-,Meeting ki jagah kya hai?
+a meeting is fixed,-,Mulaqat ki jagah batayein
+a meeting is fixed,-,میٹنگ کی جگہ کیا ہے؟
+a meeting is fixed,-,ملاقات کی جگہ کہاں ہے؟
+a meeting is fixed,-,Where is the meeting? Can I bring my brother instead of my wife?
+a meeting is fixed,-,I want the meeting with Shawal Khan instead
+a meeting is fixed,-,Can I have a consultation with Shawal Khan instead?
+a meeting is fixed,-,Does Shawal Khan have another time for a consultation?
+a meeting is fixed,-,Is Shawal Khan free at a different time for a consultation?
+a meeting is fixed,-,I need a consultation with Bilal Rehan on a different day
+a meeting is fixed,-,Schedule another consultation on a different day with Shawal Khan
+a meeting is fixed,-,"Please arrange a meeting with Shawal Khan, any other day is fine"
+a meeting is fixed,-,"My wife cannot come to the meeting, is it okay if I come alone?"
+a meeting is fixed,-,"My husband won't be able to attend the meeting, can my brother come?"
+a meeting is fixed,-,Can I bring drawings to the meeting instead of photos?
+a meeting is fixed,-,What should I bring to the meeting instead of a drawing?
+a meeting is fixed,-,How do I change the time of my meeting?
+a meeting is fixed,-,Can the architect change the meeting time?
+a meeting is fixed,-,Is it possible for the architect to move the meeting?
+a meeting is fixed,-,Who can change the meeting time?
+a meeting is fixed,-,Can I change the topic of the meeting?
+a meeting is fixed,-,Change the message of my consultation
+a meeting is fixed,-,I want to change the address for the meeting
+a meeting is fixed,-,Change the meeting place to my office
+a meeting is fixed,-,Meeting ka address change karna hai
+a meeting is fixed,-,Meeting ki jagah badal dein
+a meeting is fixed,-,Will the meeting be shifted to another office?
+a meeting is fixed,-,"How long does the meeting take, one hour or a different time?"
+a meeting is fixed,-,Is the meeting time in Pakistan time or a different time?
+a meeting is fixed,-,"meeting mein kya discuss hoga, koi doosra din bhi lagega?"
+a meeting is fixed,-,Kya meeting ke liye mujhe Karachi shift karna hoga?
+a meeting is fixed,-,Meeting ke baad kab ghar shift kar sakta hoon?
+a meeting is fixed,-,"I moved to a new house, will the meeting still happen?"
+a meeting is fixed,-,We are moving to Lahore after the meeting
+a meeting is fixed,-,"After the meeting, can the plan be changed?"
+a meeting is fixed,-,"I am busy with work, tell me quickly when is my meeting"
+a meeting is fixed,-,"I'm not at home now, when is my meeting?"
+a meeting is fixed,-,"Remind me of the meeting, I am busy these days"
+a meeting is fixed,-,Meeting kab hai? main busy hoon aaj kal
+a meeting is fixed,-,"main masroof hoon, meeting ka waqt bata dein"
+a meeting is fixed,-,Is my meeting earlier or later date than Hamid's?
+a meeting is fixed,-,Do I need to push the architect to confirm the meeting?
+a meeting is fixed,-,Who is the new architect for my meeting?
+a meeting is fixed,-,What day is my new consultation?
+a meeting is fixed,-,"The architect moved the meeting, what is the time now?"
+a meeting is fixed,-,"She moved my meeting, right?"
+a meeting is fixed,-,Meeting ka waqt kisne badla?
+a meeting is fixed,-,Did she move the meeting?
+a meeting is fixed,-,"The meeting time changed, why?"
+a meeting is fixed,-,Why was my meeting moved?
+a meeting is fixed,-,Why did the meeting time change?
+a meeting is fixed,-,Please keep the meeting notes until Monday
+a meeting is fixed,-,Can I have the meeting summary on Friday?
+a meeting is fixed,-,Can you set a reminder for the meeting on Wednesday?
+a meeting is fixed,-,Please make sure that the architect brings samples to the meeting at 11 AM
+a meeting is fixed,-,Can I do the payment at the meeting at 3 PM?
+a meeting is fixed,-,"Meeting se pehle Budh ko drawing bhej dein, ho sakta hai?"
+a meeting is fixed,-,Kya meeting ke baad Friday ko site visit ho sakti hai?
+a meeting is fixed,-,Meeting ke baad Monday ko hire request bhej sakta hoon?
+a meeting is fixed,-,Can I hire her after the meeting on Friday?
+a meeting is fixed,-,"Meeting Friday ko hai na, yaad dila dein kar dein"
+a meeting is fixed,-,Can we have the meeting at my house on Thursday?
+a meeting is fixed,-,Is the meeting on Friday or Thursday?
+a meeting is fixed,-,Can Shawal Khan have the meeting on Monday?
+a meeting is fixed,-,Let's arrange the consultation with Bilal Rehan on Monday at 3 PM
+a meeting is fixed,-,Shawal Khan ke saath Monday ko meeting rakh lein
+a meeting is fixed,-,Peer ko Shawal Khan se meeting kar dein
+a meeting is fixed,-,Who is free on Friday instead of Thursday?
+a meeting is fixed,-,I can't find my agreement
+a meeting is fixed,-,I cannot open the PDF
+a meeting is fixed,-,Can I change the design after the meeting?
+a meeting is fixed,-,What time is my meeting?
+a meeting is fixed,-,meeting kab hai?
+a meeting is fixed,-,kya meeting online ho sakti hai?
+a meeting is fixed,-,meeting ho chuki hai
+a meeting is fixed,-,architect meeting pe nahi aaya
+a meeting is fixed,-,The architect did not come to the meeting
+a meeting is fixed,-,architect ne meeting cancel kar di
+a meeting is fixed,-,I changed my phone number
+a meeting is fixed,-,mujhe doosra architect chahiye
+a meeting is fixed,-,Mujhe aur architects dikhao
+a meeting is fixed,-,meeting ke baad kya hoga?
+a meeting is fixed,-,meeting ke liye kya lana hai?
+a meeting is fixed,-,Mera budget change ho gaya hai
+a meeting is fixed,-,ghar ka size change karna hai 5 marla se 10 marla
+a meeting is fixed,-,I want to change the plot size to 10 marla
+a meeting is fixed,-,میرا آرکیٹیکٹ میٹنگ پر نہیں آیا
+a meeting is fixed,-,کیا میٹنگ کی فیس ہے؟
+a meeting is fixed,-,Book me another architect
+a meeting is fixed,-,Change language to Urdu
+a meeting is fixed,-,I can come to the meeting
+a meeting is fixed,-,Can I bring my brother to the meeting?
+a meeting is fixed,-,I cannot pay the fee
+a meeting is fixed,-,Will the architect be at the site?
+a meeting is fixed,-,Is the time of my meeting fixed?
+a meeting is fixed,-,Thank you
+a meeting is fixed,-,ok
+a meeting is fixed,-,How was the meeting?
+a meeting is fixed,-,Can I reschedule if something comes up?
+a meeting is fixed,-,What should I do if I cannot come to the meeting?
+a meeting is fixed,-,"If I can't come to the meeting, will I be charged?"
+a meeting is fixed,-,Is it a problem if I come late to the meeting?
+a meeting is fixed,-,I will be 10 minutes late for the meeting
+a meeting is fixed,-,Meeting mein 10 minute late ho jaunga
+a meeting is fixed,-,I am coming to the meeting on Thursday
+a meeting is fixed,-,See you at the meeting
+a meeting is fixed,-,Please add a note to my meeting: bring the plot papers
+a meeting is fixed,-,Change the colour of the walls
+a meeting is fixed,-,switch to dark mode
+a meeting is fixed,-,Move to the next step
+a meeting is fixed,-,What's the date today?
+a meeting is fixed,-,Today is a busy day
+a meeting is fixed,-,"I am busy today, show me architects in Lahore"
+a meeting is fixed,-,I can't find the meeting in my list
+a meeting is fixed,-,I can't see my consultation
+a meeting is fixed,-,I couldn't reach the architect
+a meeting is fixed,-,I can't meet the budget
+a meeting is fixed,-,we can't come to an agreement on the price
+a meeting is fixed,-,I can't join the two rooms
+a meeting is fixed,-,"Main nahi ja sakta site par, bhai jayega"
+a meeting is fixed,-,Architect nahi aa sakta to kya hoga?
+a meeting is fixed,-,Agar main meeting par na aa saka to?
+a meeting is fixed,-,Agar main nahi aa saka to kya karna hoga?
+a meeting is fixed,-,"The weather will change on Thursday, is the site visit safe?"
+a meeting is fixed,-,Kya aap waqt par reply karte hain?
+a meeting is fixed,-,"Ghar ka kaam late ho raha hai, kya karoon?"
+a meeting is fixed,-,Kal meeting hai ya parson?
+a meeting is fixed,-,Meeting ka time confirm kar dein
+a meeting is fixed,-,Meeting Thursday ko confirm kar dein
+a meeting is fixed,-,Friday ki meeting cancel kar dein
+a meeting is fixed,-,Meeting ke minutes Friday ko bhej dein
+a meeting is fixed,-,Mujhe Friday ko meeting ka reminder de dein
+a meeting is fixed,-,Friday ko meeting hai?
+a meeting is fixed,-,Can we have a meeting every Friday?
+a meeting is fixed,-,Put the kitchen on the first floor
+a meeting is fixed,-,make it 3 floors
+a meeting is fixed,-,Keep me updated about the meeting on Thursday
+a meeting is fixed,-,"please keep the meeting short, I have a flight on Friday"
+a meeting is fixed,-,Could you please do me a favour and check the meeting on Friday?
+a meeting is fixed,-,"The architect wants to move the meeting, is that allowed?"
+a meeting is fixed,-,Areeba Ahmad ne meeting ka waqt badal diya hai?
+a meeting is fixed,-,"My meeting was moved to Friday, right?"
+a meeting is fixed,-,Who moved my meeting?
+a meeting is fixed,-,I moved my office
+a meeting is fixed,-,Can you move faster?
+a meeting is fixed,-,change your answer
+a meeting is fixed,-,"That is not what I meant, change it"
+a meeting is fixed,-,We changed the design at the meeting
+a meeting is fixed,-,Please send the agreement before the meeting on Thursday
+a meeting is fixed,-,After the meeting on Thursday I want to hire her
+a meeting is fixed,-,Meeting ke baad main Friday ko hire karna chahta hoon
+a meeting is fixed,-,Hire request Friday ko bhej dein
+a meeting is fixed,-,Site visit Friday ko rakh dein
+a meeting is fixed,-,Friday ko site visit karwa dein
+a meeting is fixed,-,Mera naya ghar kab tayyar hoga?
+a meeting is fixed,-,I need a new date of completion for my house
+a meeting is fixed,-,Project ka time kitna lagega?
+a meeting is fixed,-,Drawing ka version change karna hai
+a meeting is fixed,-,Agreement ki date change karni hai
+a meeting is fixed,-,what other times is the architect free?
+a meeting is fixed,-,Kis din architect free hain?
+a meeting is fixed,-,Show me other dates for a consultation with Shawal Khan
+a meeting is fixed,-,Do you have other architects?
+a meeting is fixed,-,Mujhe koi aur architect chahiye
+a meeting is fixed,-,I like the first design better
+a meeting is fixed,-,The old kitchen was better
+a meeting is fixed,-,میرا گھر کب مکمل ہوگا؟
+a meeting is fixed,-,مجھے دوسرا آرکیٹیکٹ چاہیے
+a meeting is fixed,-,آرکیٹیکٹ نے کیا کہا؟
+a meeting is fixed,-,معاہدے کی تاریخ بدلنی ہے
+a meeting is fixed,-,ملاقات کیسی رہی؟
+a meeting is fixed,-,میں جمعرات کو آ رہا ہوں
+a meeting is fixed,-,کیا ملاقات جمعرات کو ہی ہے؟
+a meeting is fixed,-,Thursday is fine
+a meeting is fixed,-,See you Thursday
+a meeting is fixed,-,"The meeting on Thursday is confirmed, thank you"
+a meeting is fixed,-,"Great, thank you for the new time"
+a meeting is fixed,-,New time looks good
+a meeting is fixed,-,I accept the new time
+a meeting is fixed,-,mujhe naya waqt manzoor hai
+a meeting is fixed,-,ok move on
+a meeting is fixed,-,I will try to come on another day to your office
+a meeting is fixed,-,Tell her I said hello at the meeting
+a meeting is fixed,-,How do I get to the meeting place?
+a meeting is fixed,-,Meeting online kar dein
+a meeting is fixed,-,Can we do the meeting on phone instead?
+a meeting is fixed,-,Meeting zoom par rakh lein Friday ko
+a visit is fixed,another time,"The site visit on 22 December has to be moved, the road is closed"
+a visit is fixed,another time,"Site par us din mazdoor nahi honge, visit agay kar dein"
+a visit is fixed,another time,please shift the visit to the morning
+a visit is fixed,another time,I need another date for the site visit
+a visit is fixed,another time,visit ka time thora late kar dein
+a visit is fixed,another time,Can the architect visit on another day? I am out of city on 22 December
+a visit is fixed,another time,وزٹ کی تاریخ تبدیل کر دیں
+a visit is fixed,another time,سائٹ وزٹ کسی اور دن کر لیں
+a visit is fixed,another time,میں 22 دسمبر کو سائٹ پر نہیں آ سکتا
+a visit is fixed,another time,Reschedule the visit please
+a visit is fixed,another time,I won't be at the site on the 22nd
+a visit is fixed,another time,visit postpone karwa dein
+a visit is fixed,another time,Make the visit last 3 hours instead
+a visit is fixed,another time,"22 ko main shehar se bahar hoon, visit kisi aur din"
+a visit is fixed,-,What will the architect check on the visit?
+a visit is fixed,-,Is the visit on 22 December confirmed?
+a visit is fixed,-,Send me the report of the last visit
+a visit is fixed,-,"I want a site visit on 28 December at 11 AM for 2 hours, check the steel"
+a visit is fixed,-,Another visit is needed for the roof
+a visit is fixed,-,Who comes to the site visit?
+a visit is fixed,-,Can my contractor be at the site visit?
+a visit is fixed,-,Visit ki report kab aayegi?
+a visit is fixed,-,visit ke baad kya karna hai?
+a visit is fixed,-,The visit went well
+a visit is fixed,-,Site ka kaam ruk gaya hai
+a visit is fixed,-,Site par pani khara hai
+a visit is fixed,-,Change the site plan
+a visit is fixed,-,Can I move into the house next month?
+a visit is fixed,-,Move the gate to the other side
+a visit is fixed,-,I will move to the site next week
+a visit is fixed,-,Shift the stairs
+a visit is fixed,-,Shifting kab tak ho sakti hai?
+a visit is fixed,-,the foundation work was delayed
+a visit is fixed,-,Is the project delayed?
+a visit is fixed,-,why is there a delay?
+a visit is fixed,-,Construction late ho rahi hai
+a visit is fixed,-,kaam ki speed barha dein
+a visit is fixed,-,sariya change karna hai
+a visit is fixed,-,cement ka brand badalna hai
+a visit is fixed,-,"Time kam hai, jaldi karein"
+a visit is fixed,-,please hurry up
+a visit is fixed,-,architect se kaho jaldi drawing bheje
+a visit is fixed,-,The drawing is late
+a visit is fixed,-,Drawing Friday tak bhej dein
+a visit is fixed,-,میری سائٹ پر کام رک گیا ہے
+a visit is fixed,-,گیٹ کی جگہ بدلنی ہے
+a visit is fixed,-,سیڑھیوں کی جگہ تبدیل کر دیں
+a visit is fixed,-,چھت کی اونچائی بڑھا دیں
+a visit is fixed,-,کمرے کا سائز بڑھا دیں
+a visit is fixed,-,کام کب ختم ہوگا؟
+a visit is fixed,-,Room ka size barha dein
+a visit is fixed,-,chat ki height barha dein
+a visit is fixed,-,budget barhana hai
+a visit is fixed,-,fee kam kar dein
+a visit is fixed,-,timeline barha dein
+a visit is fixed,-,project ki duration barhani hai
+a visit is fixed,-,Meeting room ka size barha dein
+a visit is fixed,-,mujhe apna meeting room bara karna hai
+a visit is fixed,-,Visit card kahan milega?
+a visit is fixed,-,din mein kitne ghante kaam hota hai?
+a visit is fixed,-,Kitne din lagenge?
+a visit is fixed,-,waqt zaya mat karein
+a visit is fixed,-,Give me some time
+a visit is fixed,-,I need time to think
+a visit is fixed,-,take your time
+a visit is fixed,-,next time I will book earlier
+a visit is fixed,-,last time the architect came late
+a visit is fixed,-,I changed the date on the agreement
+a visit is fixed,-,What is the last date to accept the agreement?
+a visit is fixed,-,Extend the deadline of the agreement
+a visit is fixed,-,extend the agreement
+a visit is fixed,-,switch the bathroom and the kitchen
+a visit is fixed,-,change the time zone
+a visit wish waits,old time,"Never mind, I can come on the old day"
+a visit wish waits,old time,I can come on 22 December after all
+a visit wish waits,old time,"Forget it, the old time is okay"
+a visit wish waits,old time,Take back my request
+a visit wish waits,old time,Withdraw my request
+a visit wish waits,old time,Withdraw my request for another time
+a visit wish waits,old time,I don't need another time any more
+a visit wish waits,old time,No need to change the time
+a visit wish waits,old time,Do not change the time of the visit
+a visit wish waits,old time,Cancel the time change
+a visit wish waits,old time,Cancel the change
+a visit wish waits,old time,undo
+a visit wish waits,old time,Main purane waqt pe aa jaunga
+a visit wish waits,old time,"Mai 22 ko aa jaon ga, change ki zaroorat nahi"
+a visit wish waits,old time,Waqt change na karein
+a visit wish waits,old time,Time change mat karein
+a visit wish waits,old time,Rehne dein purana time
+a visit wish waits,old time,"Rehne dein, purana hi theek hai"
+a visit wish waits,old time,Pehla time hi sahi hai
+a visit wish waits,old time,purana time hi sahi hai
+a visit wish waits,old time,purane time par hi rakhein
+a visit wish waits,old time,Doosra waqt nahi chahiye
+a visit wish waits,old time,Doosre waqt ki request cancel kar dein
+a visit wish waits,old time,Darkhwast wapas le lein
+a visit wish waits,old time,Naye waqt ki request wapas le lein
+a visit wish waits,old time,نیا وقت نہیں چاہیے
+a visit wish waits,old time,وقت تبدیل نہ کریں
+a visit wish waits,old time,پہلا وقت ہی رہنے دیں
+a visit wish waits,old time,پہلے والا وقت ہی ٹھیک ہے
+a visit wish waits,old time,درخواست واپس لے لیں
+a visit wish waits,old time,دوسرے وقت کی درخواست واپس لے لیں
+a visit wish waits,old time,رہنے دیں، میں پرانے وقت پر آ جاؤں گا
+a visit wish waits,-,Keep the same architect
+a visit wish waits,-,I want to keep the old kitchen
+a visit wish waits,-,We want to keep the old boundary wall
+a visit wish waits,-,Leave the first floor as it is
+a visit wish waits,-,Can we keep the original roof?
+a visit wish waits,-,Cancel my other request
+a visit wish waits,-,Cancel my request for a new visit
+a visit wish waits,-,Drop the new request
+a visit wish waits,-,Please keep the same budget
+a visit wish waits,-,"Old one is good, I mean the kitchen"
+a visit wish waits,-,Purana ghar rehne dein
+a visit wish waits,-,Kya purana waqt hi theek hai?
+a visit wish waits,-,Is the old time still valid?
+a visit wish waits,-,Is the old date still ok for the visit?
+a visit wish waits,-,What if the architect keeps the old time?
+a visit wish waits,-,Does the old time stay?
+a visit wish waits,-,Pehle wala waqt hi hai kya abhi?
+a visit wish waits,-,Has she kept the old time?
+a visit wish waits,-,Is the new time of the visit accepted?
+a visit wish waits,-,What is the new date of the visit?
+a visit wish waits,-,Did Areeba agree to the new visit time?
+a visit wish waits,-,Visit ki jagah kahan hai?
+a visit wish waits,-,سائٹ کی جگہ کہاں ہے؟
+a visit wish waits,-,وزٹ کی جگہ کہاں ہے؟
+a visit wish waits,-,Site ki jagah barh sakti hai?
+a visit wish waits,-,Plot ki jagah batani hai visit ke liye
+a visit wish waits,-,Can I add something to the visit instead of a call?
+a visit wish waits,-,I want to change the purpose of the visit
+a visit wish waits,-,Change the duration of the visit to 3 hours
+a visit wish waits,-,Visit ka maqsad badalna hai
+a visit wish waits,-,How do I move the site visit?
+a visit wish waits,-,"I will be away during the visit, can my brother open the door?"
+a visit wish waits,-,"I won't be home on 22 December, my brother will be at the site for the visit"
+a visit wish waits,-,"Main visit pe nahi hoon ga, mera bhai hoga"
+a visit wish waits,-,"Main 22 December ko bahar hoon, bhai site par hoga"
+a visit wish waits,-,Another site visit next week please
+a visit wish waits,-,I need another site visit on 28 December
+a visit wish waits,-,Aik aur site visit chahiye 28 December ko
+a visit wish waits,-,Can we have a different architect for the visit?
+a visit wish waits,-,Change the site address
+a visit wish waits,-,Site ka address change karna hai
+a visit wish waits,-,The site has changed
+a visit wish waits,-,Move the wall in the site plan
+a visit wish waits,-,Shift the kitchen on the site
+a visit wish waits,-,The materials will be moved to the site tomorrow
+a meeting wish waits,old time,Meeting ke doosre waqt ki darkhwast wapas le lein
+a meeting wish waits,old time,Meeting ke doosre waqt ki request cancel kar dein
+a meeting wish waits,old time,Meeting ka doosra waqt nahi chahiye
+a meeting wish waits,old time,Meeting ka waqt change na karein
+a meeting wish waits,old time,Meeting ka time change mat karein
+a meeting wish waits,old time,Meeting ka waqt tabdeel nahi karna
+a meeting wish waits,old time,Do not change the time of my meeting
+a meeting wish waits,old time,Don't move the meeting
+a meeting wish waits,old time,Please don't reschedule my meeting
+a meeting wish waits,old time,I don't want another time for my meeting any more
+a meeting wish waits,old time,No need to move the meeting
+a meeting wish waits,old time,میٹنگ کے دوسرے وقت کی درخواست واپس لے لیں
+a meeting wish waits,old time,ملاقات کا دوسرا وقت نہیں چاہیے
+a meeting wish waits,old time,ملاقات کا وقت تبدیل نہ کریں
+a meeting wish waits,old time,میٹنگ کا وقت نہیں بدلنا
+a meeting wish waits,old time,I can come to the meeting after all
+a meeting wish waits,old time,I can make it to the meeting now
+a meeting wish waits,old time,Ab main meeting pe aa sakta hoon
+a meeting wish waits,old time,"Main meeting pe aa sakta hoon, purana time theek hai"
+a meeting wish waits,old time,Leave my meeting as it was
+a meeting wish waits,old time,Leave the meeting on Thursday
+a meeting wish waits,old time,Keep my meeting on Thursday
+a meeting wish waits,old time,Meeting Jumeraat ko hi rehne dein
+a meeting wish waits,old time,میٹنگ جمعرات کو ہی رہنے دیں
+a meeting wish waits,old time,ok the old time works for me
+a meeting wish waits,old time,"actually thursday is fine now, don't ask her"
+a meeting wish waits,old time,"I managed to free myself, Thursday 11 is okay"
+a meeting wish waits,old time,"please withdraw it, I can come"
+a meeting wish waits,old time,rehne dein main jumerat ko aa jaunga
+a meeting wish waits,old time,"ab koi masla nahi, main usi waqt aa jaunga"
+a meeting wish waits,old time,"nahi nahi, purana waqt hi rakhein"
+a meeting wish waits,old time,waqt mat badlein
+a meeting wish waits,old time,رہنے دیں، جمعرات ٹھیک ہے
+a meeting wish waits,old time,میں آ جاؤں گا، وقت نہ بدلیں
+the code asked for the day,another time,Any time on Friday
+the code asked for the day,another time,Next week
+the code asked for the day,another time,Agle hafte
+the code asked for the day,another time,kal shaam
+the code asked for the day,another time,اگلے ہفتے
+the code asked for the day,another time,the 18th
+the code asked for the day,another time,18 ko
+the code asked for the day,another time,jumma
+the code asked for the day,another time,جمعہ
+the code asked for the day,another time,tomorrow
+the code asked for the day,another time,parso
+the code asked for the day,another time,kal
+the code asked for the day,another time,کل
+the code asked for the day,another time,Subah ka waqt
+the code asked for the day,another time,afternoon
+the code asked for the day,another time,Friday at 3
+the code asked for the day,another time,Friday 3 PM
+the code asked for the day,another time,3 baje
+the code asked for the day,another time,Saturday morning please
+the code asked for the day,another time,18 December at 2:00 PM
+the code asked for the day,another time,Jume ko 2 baje
+the code asked for the day,another time,The first one
+the code asked for the day,another time,koi bhi
+the code asked for the day,another time,پہلا والا
+the code asked for the day,another time,دو بجے
+the code asked for the day,another time,Is Friday at 3 possible?
+the code asked for the day,another time,How about Friday?
+the code asked for the day,another time,Thursday at 4 PM
+the code asked for the day,another time,Can we do 2 PM?
+the code asked for the day,another time,next Monday or Tuesday
+the code asked for the day,-,What is the rate of Shawal Khan?
+the code asked for the day,-,First tell me how much a consultation costs
+the code asked for the day,-,Show me the portfolio of Shawal Khan
+the code asked for the day,-,Is Shawal Khan free on Friday?
+the code asked for the day,-,I want to book Shawal Khan on Friday at 10 AM instead
+the code asked for the day,-,"No, Thursday is fine"
+the code asked for the day,-,"Nahi, Jumeraat hi theek hai"
+the code asked for the day,-,Can my first drawing be changed?
+the code asked for the day,-,Pehle mujhe Bilal Rehan ka portfolio dikhao
+the code asked for the day,-,پہلے مجھے فیس بتائیں
+the code asked for the day,-,Did my wife book something on 18 December?
+the code asked for the day,-,What happened on 10 December?
+the code asked for the day,-,The last question: is there a fee?
+the code asked for the day,-,Leave it
+the code asked for the day,-,Rehne dein
+the code asked for the day,-,"never mind, keep it"
+the code asked for the day,-,Request a site visit on 22 December at 10 AM
+the code asked for the day,-,Show my agreement
+the code asked for the day,-,Hello
+the code asked for the day,-,thank you
+a new booking is talked about,-,"Then please do the consultation on another day, Monday at 10 AM"
+a new booking is talked about,-,"Consultation kisi aur din rakh dein, Monday 10 baje"
+a new booking is talked about,-,پھر مشاورت کسی اور دن رکھ دیں، پیر کو 10 بجے
+a new booking is talked about,-,"OK, move the consultation to Monday at 10 AM then"
+a new booking is talked about,-,"Please arrange the meeting with Shawal Khan on a different day, Monday 10 AM"
+a new booking is talked about,-,Is there another time on Monday for the consultation?
+a new booking is talked about,-,"I can't come on Monday, make the consultation Tuesday"
+a new booking is talked about,-,"Friday instead please, for the meeting"
+a new booking is talked about,-,meeting Friday ko rakh lein
+a new booking is talked about,-,change the day to Monday
+a new booking is talked about,-,"Monday ko meeting kar dein, us din nahi aa sakta"
+nothing is booked,-,I cannot come to the meeting
+nothing is booked,-,another day please
+nothing is booked,-,Can we meet on Friday?
+nothing is booked,-,meeting Friday ko rakh lein
+nothing is booked,-,Consultation kisi aur din rakh dein
+nothing is booked,-,I want to meet the architect on Friday instead of Thursday
+nothing is booked,-,Can I change the time later?
+nothing is booked,-,main nahi aa sakta
+nothing is booked,-,"I am busy on Friday, find me an architect for Saturday"
+nothing is booked,another time,Move my meeting to Friday
+nothing is booked,another time,Consultation ko Jume ko shift kar dein

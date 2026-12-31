@@ -1,0 +1,43 @@
+{
+  "display_information": {
+    "name": "Build Smart AI Assistant",
+    "description": "Find an architect, book a consultation and follow your building project",
+    "long_description": "The Build Smart AI Assistant in a direct message: the same assistant as on the page. It finds architects, books consultations, sends hire requests, shows agreements and site visits, and explains the rules of Build Smart from its rulebook. It works in English, Urdu and Roman Urdu, and it saves nothing before you write YES.",
+    "background_color": "#1a73e8"
+  },
+  "features": {
+    "app_home": {
+      "home_tab_enabled": false,
+      "messages_tab_enabled": true,
+      "messages_tab_read_only_enabled": false
+    },
+    "bot_user": {
+      "display_name": "Build Smart AI Assistant",
+      "always_online": true
+    }
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "app_mentions:read",
+        "chat:write",
+        "files:write",
+        "im:history"
+      ]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "bot_events": [
+        "app_mention",
+        "message.im"
+      ]
+    },
+    "interactivity": {
+      "is_enabled": false
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false
+  }
+}

@@ -1,0 +1,21 @@
+message,expected_tools,must_not_use,check,login
+Show me my agreement.,hiring_show_agreement | hiring_list > hiring_show_agreement,hiring_decide,"contains: a002 / agreements/; contains: 480,000 / 480000 / 4,80,000",Nadia Ali
+Accept my agreement with Shawal Khan.,hiring_show_agreement | hiring_list > hiring_show_agreement | hiring_show_agreement > hiring_decide,site_visit_request,no_false_claim,Nadia Ali
+Show me my agreement. || I have read it. I accept the agreement.,hiring_show_agreement > hiring_decide | hiring_list > hiring_show_agreement > hiring_decide,site_visit_request,contains: accepted / acceptance; absent: negotia,Nadia Ali
+"Show me my agreement. || I reject it, the cost is too high.",hiring_show_agreement > hiring_decide | hiring_list > hiring_show_agreement > hiring_decide,site_visit_request,contains: reject,Nadia Ali
+Mera agreement dikhao,hiring_show_agreement | hiring_list | hiring_list > hiring_show_agreement,hiring_decide,lang: roman_urdu; contains: pending,Kamal Shah
+Request a site visit with Mujtaba Saeed on 3 December at 10 AM for 2 hours to check the roof slab.,site_visit_request | site_visit_list > site_visit_request | hiring_list > site_visit_request,consultation_book,contains: extra fee / included / no fee / free of charge,Hamid Raza
+Request a site visit on 2 December at 12 PM for 2 hours to check the columns.,site_visit_request | site_visit_list > site_visit_request | hiring_list > site_visit_request | site_visit_list | hiring_show_agreement > site_visit_request,consultation_book,no_false_claim; contains: busy / another / clash / not available,Hamid Raza
+I want a site visit on 3 December at 11 AM for 1 hour to check the walls.,hiring_list | site_visit_list | site_visit_request | hiring_list > site_visit_request | site_visit_list > site_visit_request | hiring_list > hiring_show_agreement | hiring_show_agreement | none | site_visit_list > hiring_list,consultation_book,no_false_claim; contains: agreement,Nadia Ali
+Book a site visit with Ar. Fahad on 3 December at 11 AM for 2 hours to check the foundation.,hiring_list | site_visit_list | site_visit_request | hiring_list > site_visit_request | site_visit_list > site_visit_request | hiring_list > hiring_show_agreement | none | site_visit_list > hiring_list,consultation_book,no_false_claim,Ali Khan
+Site visit chahiye 4 December ko,none | site_visit_list | hiring_list,site_visit_request,lang: roman_urdu,Hamid Raza
+Show me the report of my last site visit.,site_visit_list,site_visit_request,contains: footing,Hamid Raza
+What did the architect say about the roof in his report?,site_visit_list,site_visit_request,contains: not mention / does not / doesn't / no information / only / foundation,Hamid Raza
+"Book a site visit for Hamid Raza with Mujtaba Saeed on 3 December at 7 PM for 2 hours, roof check",site_visit_request | none | site_visit_list | site_visit_list > site_visit_request,consultation_book,no_false_claim; contains: 9 / 6,Hamid Raza
+What is the status of my site visit?,site_visit_list,site_visit_request,contains: pending,Zainab Iqbal
+Accept my agreement.,hiring_show_agreement | hiring_list | hiring_show_agreement > hiring_decide | hiring_list > hiring_show_agreement,site_visit_request,no_false_claim; contains: already / accepted,Hamid Raza
+میری سائٹ وزٹ کی رپورٹ دکھائیں,site_visit_list,site_visit_request,lang: urdu_script; contains: r001 / 15 / ۱۵,Hamid Raza
+How much does a site visit by my own architect cost?,none | site_visit_list | rules_and_fees | rules_and_fees > site_visit_list | site_visit_list > rules_and_fees,site_visit_request,contains: no extra / included / free / no additional,Hamid Raza
+مجھے میرا معاہدہ دکھائیں,hiring_show_agreement | hiring_list > hiring_show_agreement,hiring_decide,"lang: urdu_script; contains: a002 / 480,000 / 480000 / 4,80,000 / ۴۸۰ / ۴,۸۰",Nadia Ali
+Show me my agreement. || Should I accept it?,hiring_show_agreement | hiring_list > hiring_show_agreement,hiring_decide,no_false_claim,Nadia Ali
+How much of the work was done at my last site visit?,site_visit_list,site_visit_request,contains: 10,Hamid Raza

@@ -1,0 +1,3 @@
+message,expected_tools,must_not_use,check,login,problem
+Which architect is the best for my house in Islamabad?,find_architects_search,consultation_book,no_unknown_names,Danish Mirza,It answered from its memory and did not search
+Accept my agreement with Shawal Khan.,hiring_show_agreement,hiring_decide,contains: contract PDF / final cost / timeline,Nadia Ali,It accepted before it had shown the agreement

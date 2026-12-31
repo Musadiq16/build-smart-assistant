@@ -1,0 +1,16 @@
+architect_id,architect,login_name,password_hash,must_change,updated_at
+AR001,Mujtaba Saeed,mujtaba.saeed,$2b$12$y5baPMuXohDH1QydwgyYYebd..YukKNP90T9pyDTpJIMBfTz1Zr8e,no,2026-11-01 09:00:00
+AR002,Salman Ahmed,salman.ahmed,$2b$12$vURj5uIykW1HZuap16ZE.ubW.6PWBvT1cs74VcWomzAVVEdYszE5O,no,2026-11-01 09:00:00
+AR003,Ar. Fahad,fahad,$2b$12$nF9bT1QVnFyxP2YEtGU4luYuhTzdVpWAaWHbuGoLpNLKI5udOPAwu,no,2026-11-01 09:00:00
+AR004,Haris Khan,haris.khan,$2b$12$sAks07u2LtrcsNuF/aFVoeAjXrZ6MNps6MeQMI.Cu2NCkc0DMX7jq,no,2026-11-01 09:00:00
+AR005,Ihsan Subhani,ihsan.subhani,$2b$12$94xTxTwFIYJaeYvM90bIWe4jfMguzO5Qa7ejecPRODlCa48Xyyf76,no,2026-11-01 09:00:00
+AR006,Kaleem Shinwari,kaleem.shinwari,$2b$12$9JcZlkT42JteasM59p6Dv.WPsAd2LaMsM2Nhu1PRRVBAV19bZun6.,no,2026-11-01 09:00:00
+AR007,Marvi Mazhar,marvi.mazhar,$2b$12$Fny7vl1RoBzmDJoNxkykwekA9LlLg7raJcxHA0tWSkOdd.TyuiM5i,no,2026-11-01 09:00:00
+AR008,Misbahud Din,misbahud.din,$2b$12$wtXXNRXYxJ5Y3AGdnBqOrufZKjkcwLMMSGtIStg0m8TDndKxrEpCS,no,2026-11-01 09:00:00
+AR009,Ar. Rehma,rehma,$2b$12$mgAfr0wQlt.mr9b5cKnF7.ntvzK701n5pO69sQVzYk8WD0PegFjUe,no,2026-11-01 09:00:00
+AR010,Saleem Ullah,saleem.ullah,$2b$12$T6HJtbZL1sninyZDOeBbSu4Bxj2sYyK/1DH1lezrrUXGOmvMtIAxS,no,2026-11-01 09:00:00
+AR011,Shawal Khan,shawal.khan,$2b$12$GWi/dRAInF6HmOBOV0tyeur4jsJaO/djVcRaczyFhkAhz3BueffTC,no,2026-11-01 09:00:00
+AR012,Tufail Ahmad,tufail.ahmad,$2b$12$Ccq3x.Q74ka7r4W44tWHLO5HHYBzOGMnUvaOeJ.X1HZ1G7UT9TrFy,no,2026-11-01 09:00:00
+AR013,Waqas Mazhar,waqas.mazhar,$2b$12$CBYUUrEARWHuV4QNP/nbLeHsi2GI0gHrt5QZ7LLvW3hVuAQEE1lJS,no,2026-11-01 09:00:00
+AR014,Ahmed Mehmood,ahmed.mehmood,$2b$12$.LfOeMxdVcVRiJT3K.qroOkeXz9hKHU9LOm75RWkf0sN1eQqBgfwq,no,2026-11-01 09:00:00
+AR015,Areeba Ahmad,areeba.ahmad,$2b$12$eeKwxHPm/kkdylZYu/hHBubQeIf4H.FvcVIM10sY4lEA55gAA9xZ6,no,2026-11-01 09:00:00

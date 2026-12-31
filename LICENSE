@@ -1,0 +1,15 @@
+Copyright (c) 2026 Musadiq Saeed. All rights reserved.
+
+This covers Build Smart AI Assistant as a whole: the code, the instructions of the agent, the rulebook, the texts, the tests, the
+screens and the pictures.
+
+The team of the course may read, run and assess the project. Anybody else who is able to see it may read it.
+
+Everything else needs the written permission of the author first. That means above all:
+- copying the project or a part of it into another product or repository, publishing it again, selling it or using it in a business;
+- rebuilding it from this code or from the instructions of its agent, by hand or with an AI tool, in the same or in another
+  programming language;
+- giving it to an AI tool as a template for a similar product, or as training data.
+
+The names, portfolios and pictures of the architects belong to them. The fonts in static/ have their own licence (SIL Open Font
+License 1.1, see the two OFL files there). The libraries the project uses have their own licences too.

@@ -1,0 +1,34 @@
+# The offline checks on Linux: the same check_all.py as on the laptop, without the real Gemini. It gets no secrets and
+# may only read the repository.
+name: check
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      # The commit of each action, not its version name: a name can be moved to other code (it was, in March 2025: tj-actions)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+        with:
+          fetch-depth: 0   # every commit, for the secret scan of the history
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951   # v10.4.2
+        with:
+          python-version: "3.14"
+      - run: uv sync --frozen
+      - run: uv run check_all.py
+      - run: uv run secrets_check.py --history
+      - name: The full output of every check, when one failed
+        if: failure()
+        run: cat check_all_results.txt

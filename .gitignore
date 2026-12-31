@@ -1,0 +1,55 @@
+.env
+# Any other env file (.env.local, .env.production...) stays private; only the placeholder file is shared
+.env.*
+!.env.example
+.venv/
+__pycache__/
+# The architects' portfolios hold private details: nothing under portfolios/ is shared, also no upload in a subfolder, only
+# the list of the 15 originals (pages, size, sha256) and the README
+portfolios/*
+!portfolios/README.txt
+!portfolios/portfolio_manifest.csv
+test_results.txt
+*_results.txt
+*_calls.csv
+.streamlit/secrets.toml
+# Version 4: what the agent learned on this computer (lessons can hold homeowners' messages)
+learning/
+# Streamlit skills folders: never upload them
+.agents/
+.claude/
+reports/photos/
+# The photos of a report that is not sent yet (report_drafts.py)
+reports/drafts/
+# The drawings the architects sent (drawings.py); demo_drawings/ holds two samples to send in a demo
+drawings/
+# Version 7: the emails kept on this computer, and the key that signs the email buttons
+outbox/
+.approval_secret
+# Version 9: the day the demo story moved to on this computer
+data/.demo_day
+# Review fix B1: the lock file of each folder, and the temporary file of a safe write that was cut off
+.write.lock
+.*.tmp
+# Phase 4: the activity log of this computer (built on the first start), its head and the copies kept by a reset
+data/activity_log.csv
+data/.activity_head
+data/activity_archive/
+# Phase 5, part 2 (review finding L5): the records of this computer and the demo PDFs made from them are never
+# uploaded. demo_data/ is the source: the first start builds data/ and the demo PDFs from it. The blank agreement
+# form agreements/TEMPLATE_Architect_Owner_Agreement.pdf stays in git.
+data/
+agreements/A[0-9][0-9][0-9]_*.pdf
+reports/R[0-9][0-9][0-9]_*.pdf
+# Phase 4: the temporary copy check_portfolios.py works on (removed when it ends)
+.check_portfolios_*/
+# Phase 8a guards: the guard log (what each guard blocked, no messages or numbers) stays on this computer
+logs/
+# Phase 8b: the saved chats (each holds a person's messages) and the once-only keys stay on this computer. data/ is ignored
+# already; these lines say why, and keep it so if the data/ line is ever narrowed.
+data/chats/
+data/.once_only.json
+data/.gemini_spend.json
+
+# Phase 9a (P20): the private comparison notes stay on this computer, never in the repository
+local_notes/

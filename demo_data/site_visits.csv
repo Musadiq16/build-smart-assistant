@@ -1,0 +1,7 @@
+visit_id,project_id,homeowner_name,homeowner_id,architect,architect_id,date,time,duration_hours,purpose,notes,status,created_at,replied_at
+V001,P001,Hamid Raza,HO005,Mujtaba Saeed,AR001,2026-11-15,10:00 AM,2,Foundation check before concrete,,done,2026-11-10 09:00,2026-11-10 15:00
+V002,P001,Hamid Raza,HO005,Mujtaba Saeed,AR001,2026-12-02,11:00 AM,2,Column and beam steel check,,approved,2026-11-22 10:00,2026-11-22 18:00
+V003,P002,Zainab Iqbal,HO008,Ar. Fahad,AR003,2026-11-27,11:00 AM,2,Site layout and excavation check,Please bring the layout drawings,pending,2026-11-21 09:30,
+V005,P002,Zainab Iqbal,HO008,Ar. Fahad,AR003,2026-11-08,10:00 AM,2,Plinth beam steel check,,done,2026-11-04 14:00,2026-11-04 18:30
+V006,P001,Hamid Raza,HO005,Mujtaba Saeed,AR001,2026-12-08,10:00 AM,2,Roof slab shuttering check,,pending,2026-11-24 15:00,
+V007,P002,Zainab Iqbal,HO008,Ar. Fahad,AR003,2026-11-25,10:00 AM,2,Ground floor column steel check,,approved,2026-11-21 12:00,2026-11-21 18:00

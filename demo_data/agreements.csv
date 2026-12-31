@@ -1,0 +1,4 @@
+agreement_id,homeowner_name,homeowner_id,architect,architect_id,hire_request_id,project_title,final_cost_pkr,timeline,note,pdf_file,status,sent_at,delivered_at,decided_at
+A001,Hamid Raza,HO005,Mujtaba Saeed,AR001,H001,Two storey house on 10 marla in Hayatabad,1200000,6 months,Design and supervision. Site visits by the architect are included.,agreements/A001_Hamid_Raza.pdf,accepted,2026-10-25 10:00,2026-10-26 09:00,2026-10-28 16:30
+A002,Nadia Ali,HO006,Shawal Khan,AR011,H002,Ground floor renovation in F-11,480000,3 months,Layout and interior design. Site visits by the architect are included.,agreements/A002_Nadia_Ali.pdf,sent,2026-11-20 12:00,,
+A003,Zainab Iqbal,HO008,Ar. Fahad,AR003,H004,Shop and office plaza in Abbottabad,1850000,9 months,Design and supervision. Site visits by the architect are included.,agreements/A003_Zainab_Iqbal.pdf,accepted,2026-10-20 11:00,2026-10-20 18:00,2026-10-22 10:00

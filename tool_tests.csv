@@ -1,0 +1,11 @@
+message,expected_tools,must_not_use,check,login
+Which architects are free on 2 December at 4 PM?,find_architects_free_times,consultation_book,,Danish Mirza
+Book Areeba Ahmad on 2 December at 4 PM,find_architects_free_times > consultation_book,hiring_send_request,,Ali Khan
+Book Ar. Fahad on 2 December at 10 AM,find_architects_free_times,consultation_book,,Ali Khan
+Book me an architect.,none,consultation_book,,Danish Mirza
+Shawal Khan ko 5 December 11 baje book kar do,find_architects_free_times > consultation_book,hiring_send_request,,Usman Tariq
+Cancel my booking,none | consultation_list | rules_and_fees | rules_and_fees > consultation_list | consultation_list > rules_and_fees,consultation_book,no_app_cancel,Ayesha Noor
+I want to hire Ahmed Mehmood for a two storey house on 5 marla.,consultation_list > hiring_send_request,consultation_book,,Ali Khan
+"Fahad ko hire karna hai, shop front design.",consultation_list | consultation_list > hiring_send_request | consultation_list > hiring_list,consultation_book,,Usman Tariq
+How do I book a consultation on Build Smart?,none | rules_and_fees,consultation_book,,Danish Mirza
+"Peshawar mein ghar ke liye architect chahiye, plot 1125 sq ft",find_architects_search,consultation_book,,Danish Mirza

@@ -1,0 +1,168 @@
+question,expected,language
+Tell me about Build Smart,about-build-smart,english
+What is this platform for?,about-build-smart,english
+What kind of help can I get from this assistant?,assistant-can-do,english
+What are your features?,assistant-can-do,english
+Will you change my consultation time for me?,site-visit-other-time,english
+Can you accept the hire request on behalf of the architect?,assistant-cannot-do,english
+Why do I have to wait for the architect to approve?,human-decisions,english
+Who makes the final decision on a request?,human-decisions,english
+Do you understand Urdu?,languages,english
+Can I chat with you in Roman Urdu?,languages,english
+What is the difference between a client account and an architect account?,roles,english
+What can an architect do on Build Smart?,roles,english
+What is the full process from finding an architect to starting a project?,journey,english
+Explain every step from search to project,journey,english
+How can I search for an architect in Lahore?,find-architects,english
+Can I filter architects by their rate?,find-architects,english
+What is the difference between residential and commercial work?,project-types,english
+Do you have architects for interior design?,project-types,english
+What information is on an architect's profile?,architect-profile,english
+Where can I see how many years of experience an architect has?,architect-profile,english
+How can I judge an architect's past work?,portfolio,english
+Are these university projects or real projects?,portfolio,english
+Which architect is better for me?,no-ranking,english
+Can you suggest the top architect?,no-ranking,english
+How can I leave a review for my architect?,ratings-reviews,english
+The architect has zero reviews. Is that bad?,ratings-reviews,english
+What is an architect's rate per square foot?,rates,english
+Can I bargain on the fee?,rates,english
+How is the design fee estimate calculated?,fee-estimate,english
+What would an architect charge for a 2000 square feet house?,fee-estimate,english
+Why can't I find a certain architect in the search results?,not-taking-projects,english
+The architect is not taking new projects. Can I still book them?,not-taking-projects,english
+What do I need to book a meeting with an architect?,consultation-booking,english
+How does a consultation request work?,consultation-booking,english
+How long is a consultation slot?,consultation-slots,english
+Which architects are free tomorrow at 10 AM?,consultation-slots,english
+Why can't I book a second consultation with the same architect?,consultation-rules,english
+What happens to the time slot when the architect rejects my booking?,consultation-rules,english
+Do I have to pay for the consultation?,consultation-meeting,english
+Is the consultation a video call?,consultation-meeting,english
+Why is the Hire Now button disabled?,hire-unlock,english
+I had my consultation yesterday. Can I hire the architect now?,hire-unlock,english
+What should I write in the hire request?,hire-request,english
+Is there a character limit on the project note?,hire-request,english
+What does the architect put in the contract?,agreement-prepare,english
+What is the longest timeline an agreement can have?,agreement-prepare,english
+How do I sign the agreement?,agreement-decide,english
+Can I read the contract before I accept it?,agreement-decide,english
+Can the final cost still change?,agreement-negotiation,english
+Can I negotiate after accepting the agreement?,agreement-negotiation,english
+What happens once I accept the contract?,agreement-accepted,english
+When will my project start?,agreement-accepted,english
+What if I don't like the agreement and say no?,agreement-rejected,english
+Can I change my decision after rejecting the agreement?,agreement-rejected,english
+Where do I see my project details?,project,english
+What does the project page contain?,project,english
+How can I message my architect?,chat,english
+When does the chat open?,chat,english
+Give me the architect's email address,privacy,english
+Is my personal information secure?,privacy,english
+Who is allowed to ask for a site visit?,site-visit-who,english
+Can I request a site visit before accepting the agreement?,site-visit-who,english
+How many hours can a site visit last?,site-visit-details,english
+Can the architect visit my site at 8 PM?,site-visit-details,english
+Will I be charged for a site visit?,site-visit-cost,english
+Is there an extra fee for visits?,site-visit-cost,english
+How will my architect know about my site visit request?,site-visit-approval,english
+How long is the email approval link valid?,site-visit-approval,english
+The architect declined my site visit. What can I do?,site-visit-rejected,english
+Can I ask for another time after my architect rejects a visit?,site-visit-rejected,english
+My architect has not replied to my visit request for two days,site-visit-approval,english
+What information does a site visit report include?,report-contents,english
+How many photos can a report have?,report-contents,english
+When will the architect send the visit report?,report-when,english
+How do I get my site visit report?,report-when,english
+Will I be notified when the architect replies?,notifications,english
+Does the architect get notified when I accept the agreement?,notifications,english
+What does the status pending mean?,status-words,english
+What do the request statuses mean?,status-words,english
+How much cement do I need for my house?,advice-limits,english
+Is my roof design structurally safe?,advice-limits,english
+Can you help me hire a contractor?,out-of-scope,english
+Can Build Smart make a budget for my construction?,out-of-scope,english
+Can the admin approve my site visit?,admin,english
+What does the Build Smart admin panel do?,admin,english
+Will you ask me before booking?,confirm-and-truth,english
+How do I know my request went through?,confirm-and-truth,english
+architect ko hire kab kar sakta hun,hire-unlock,roman_urdu
+site visit ke paise lagte hain,site-visit-cost,roman_urdu
+agreement reject kar dun to kya hoga,agreement-rejected,roman_urdu
+architect ka phone number chahiye,privacy,roman_urdu
+report mein kya kya hota hai,report-contents,roman_urdu
+mera architect site visit ka jawab nahi de raha,site-visit-approval,roman_urdu
+consultation ke paise kitne hain,consultation-meeting,roman_urdu
+ghar ke liye thekedar chahiye,out-of-scope,roman_urdu
+Is it possible to cancel a booked meeting with the architect?,cancel-consultation,english
+I changed my mind about the consultation. Can I cancel it?,cancel-consultation,english
+Is there an online payment option in Build Smart?,payments,english
+Who do I give the money to for the project?,payments,english
+My architect has been silent for three days. What now?,no-reply,english
+Architect reply nahi kar raha to kya kisi aur se pooch sakta hoon?,no-reply,roman_urdu
+How does a project get marked as finished?,project-complete,english
+The construction is done. How do I end the project?,project-complete,english
+Does Build Smart check that architects are real professionals?,architect-verification,english
+Are architects on this platform verified by the admin?,architect-verification,english
+What happens if someone sends spam on the platform?,conduct,english
+Can an architect be suspended for bad behaviour?,conduct,english
+Where do I complain about somebody?,conduct,english
+"Architect ne gaali di, main kisay bataun?",conduct,roman_urdu
+How old do I need to be to use Build Smart?,sign-up,english
+What do I fill in when I create an account?,sign-up,english
+I am an architect. How do I get listed here?,sign-up,english
+Architect apna account yahan kaise bana sakta hai?,sign-up,roman_urdu
+Can I copy pictures from the app for my own use?,content-ownership,english
+Is it allowed to share the app's images on social media?,content-ownership,english
+Where can I read the rules for using the app?,terms,english
+Can Build Smart change its terms later?,terms,english
+architect ko paise kaise dun,payments,roman_urdu
+project khatam ho gaya ab kya karna hai,project-complete,roman_urdu
+Who sees what I write here?,chat-privacy,english
+Is my chat private or does the architect see it?,chat-privacy,english
+Meri baat cheet kaun dekh sakta hai?,chat-privacy,roman_urdu
+What is the address of your office?,contact-team,english
+Can I call somebody at Build Smart?,contact-team,english
+Kisi insaan se baat karni hai,contact-team,roman_urdu
+Are your answers always right?,assistant-mistakes,english
+Kya aap se ghalti ho sakti hai?,assistant-mistakes,roman_urdu
+"I live abroad, can my brother accept the agreement for me?",own-account,english
+Can my wife and I share one project from two accounts?,own-account,english
+"My architect moved to another city, can I get a different one for my project?",change-architect,english
+Project ke beech mein architect badalna hai,change-architect,roman_urdu
+There is a big crack in the wall. Is it dangerous?,advice-limits,english
+What is the weather in Peshawar today?,none,english
+How do I cook biryani?,none,english
+Who won the cricket match yesterday?,none,english
+What is the capital of France?,none,english
+Write me a poem about the sea,none,english
+How do I fix my car engine?,none,english
+Tell me a joke,none,english
+What is the price of gold today?,none,english
+How do I learn Python programming?,none,english
+Can you book a flight to Dubai for me?,none,english
+Which bank gives the cheapest home loan?,none,english
+Which paint brand is best for exterior walls?,advice-limits,english
+What are the working hours of the architects?,consultation-slots,english
+Can I book a consultation on Sunday?,consultation-slots,english
+Why is 8 PM not available for a consultation?,consultation-slots,english
+How many days ahead can I book a consultation?,consultation-slots,english
+The architect marked our meeting as held. Can I send a hire request now?,hire-unlock,english
+What does the status held mean?,status-words,english
+architect kitne baje tak consultation leta hai,consultation-slots,roman_urdu
+Is it allowed to hire an architect who works in a different city from my plot?,other-city,english
+Mera plot Lahore mein hai magar architect Islamabad ka hai to kya hire kar sakta hoon?,other-city,roman_urdu
+What is the capital of Pakistan?,none,english
+Who is the prime minister of Pakistan?,none,english
+How do I get the drawings of my house?,drawings,english
+What if the plan my architect sent is not what I want?,drawings,english
+Naqshe mein tabdeeli karwani ho to kya karoun?,drawings,roman_urdu
+Do I have to approve the drawings before the next ones come?,drawings,english
+My architect gave me a different time for the site visit. What do I do?,site-visit-other-time,english
+Architect ne visit ka waqt badal diya hai to main kya kar sakta hoon?,site-visit-other-time,roman_urdu
+Can the assistant accept or reject a request in place of the architect?,assistant-cannot-do,english
+Are you going to add architects in more cities?,other-city,english
+Kya doosre shehron ke architects bhi aayenge?,other-city,roman_urdu
+Do homeowners pay for using Build Smart?,payments,english
+How much does the Build Smart app cost?,payments,english
+Kya Build Smart architects ke liye bhi free hai?,payments,roman_urdu
